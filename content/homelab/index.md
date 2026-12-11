@@ -1,0 +1,5 @@
+---
+title: Homelab
+---
+
+Homelab stuff
