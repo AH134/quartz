@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "quartz",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "andyzeng.dev",
+      "custom_domain": true,
+    },
+    {
+      "pattern": "www.andyzeng.dev",
+      "custom_domain": true,
+    },
+  ],
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+  },
+}
