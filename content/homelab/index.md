@@ -2,7 +2,7 @@
 title: Homelab
 ---
 
-yes homelab.
+_yes homelab._
 
 ## Hardware
 
